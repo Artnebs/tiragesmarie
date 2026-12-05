@@ -1,12 +1,11 @@
 {
   "version": 2,
-  "buildCommand": "vite build",
+  "buildCommand": "vite build --base=/tirages-marie/",
   "outputDirectory": "dist/public",
   "installCommand": "pnpm install",
   "framework": null,
   "functions": {
     "api/index.ts": {
-      "runtime": "nodejs22.x",
       "maxDuration": 60
     }
   },
@@ -16,8 +15,16 @@
       "dest": "/api/index.ts"
     },
     {
-      "src": "/(.*)",
-      "dest": "/$1"
+      "src": "/tirages-marie/assets/(.*)",
+      "dest": "/assets/$1"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(?:services|booklet|booking|blog(?:/[^/]+)?|about|faq|contact|mentions-legales|politique-de-confidentialite|payment-(?:success|cancel)|admin(?:/(?:login|blog))?)/?",
+      "methods": ["GET", "HEAD"],
+      "dest": "/index.html"
     }
   ]
 }
