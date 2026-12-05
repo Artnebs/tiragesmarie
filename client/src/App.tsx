@@ -5,10 +5,6 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import { ROUTES } from "@shared/constants";
 
-// VITE_BASE_PATH is set to /tirages-marie/ in the Vercel project env.
-// Leave it unset (or set to /) for local dev so routing is unchanged.
-const BASE_PATH = (import.meta.env.VITE_BASE_PATH as string | undefined) ?? "/";
-
 import Home from "./pages/Home";
 import Services from "./pages/Services";
 import Booklet from "./pages/Booklet";
@@ -25,6 +21,12 @@ import AdminBlog from "./pages/AdminBlog";
 import PaymentSuccess from "./pages/PaymentSuccess";
 import PaymentCancel from "./pages/PaymentCancel";
 import NotFound from "./pages/NotFound";
+
+// Workshop keeps the deployment prefix in the browser; the direct site does not.
+const configuredBase = import.meta.env.BASE_URL.replace(/\/+$/, "");
+const pathname = window.location.pathname;
+const BASE_PATH =
+  pathname === configuredBase || pathname.startsWith(`${configuredBase}/`) ? configuredBase : "";
 
 function RouterSwitch() {
   return (
