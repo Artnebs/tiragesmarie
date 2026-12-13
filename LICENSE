@@ -1,21 +1,33 @@
-MIT License
+Tous droits réservés — All Rights Reserved
 
-Copyright (c) 2026 Artnebs
+Copyright (c) 2026 Arthur Nebbou
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Ce logiciel et son code source sont la propriété exclusive d'Arthur Nebbou.
+Aucun droit n'est concédé par la simple mise à disposition de ce dépôt.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Sont notamment interdits, en l'absence d'une autorisation écrite préalable et
+signée du titulaire des droits : l'utilisation, la copie, la modification,
+la fusion, la publication, la distribution, la sous-licence, la vente, et la
+création d'œuvres dérivées, en tout ou partie.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+L'accès à ce dépôt, quel qu'en soit le motif — consultation, revue de code,
+audit, collaboration, évaluation — ne vaut ni cession, ni licence, ni
+autorisation tacite d'aucune sorte.
+
+Toute utilisation par une société, y compris une société dont le titulaire
+est associé ou dirigeant, requiert un contrat de licence écrit et distinct.
+
+---
+
+This software and its source code are the exclusive property of Arthur Nebbou.
+No rights are granted by the mere availability of this repository. Use,
+copying, modification, merging, publication, distribution, sublicensing,
+sale, and the creation of derivative works are prohibited, in whole or in
+part, without the prior written and signed permission of the rights holder.
+
+Accessing this repository — for review, audit, collaboration or evaluation —
+grants no license and no implied permission of any kind.
+
+---
+
+Contact : arthur.nebbou@gmail.com
